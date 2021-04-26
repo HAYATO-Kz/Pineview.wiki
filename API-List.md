@@ -81,7 +81,7 @@
 2. Copy collection: `/copy_collection`
  - Request: 
 ```json
-{ "body": {"userToken": "example_jwt_token_xxx", "collection_id", : "123456789"} }
+{ "body": {"userToken": "example_jwt_token_xxx", "collection_id" : "123456789"} }
 ```
  - Response:
 ```json
@@ -101,22 +101,60 @@
 ```json
 { "body": {"collection_id" :"123456789"} }
 ```
- - Response: { message }
+ - Response: 
+```json
+{ "message": "deleted" }
+```
 5. Get collection by id: `/collection_detail/:collection_id`
- - Request: { params: {collection_id} }
- - Response: { message }
+ - Request: 
+```json
+{ "params": {"collection_id": "123456789"} }
+```
+ - Response: 
+```json
+{ "collection_icon": "king", "collection_color": "#ffffff", "collection_title": "collection title"}
+```
 6. List of collection: `/collections`
- - Request: { query: {token} }
- - Response: { message }
+ - Request: 
+```json
+{ "query": {"token": "example_user_token_xxx"} }
+```
+ - Response: 
+```json
+{ "collection_icon": "king", "collection_color": "#ffffff", "collection_title": "collection title", "collection_id": "123456789","kratoo_ids":string[]}[]
+```
 7. Get collection: `/collection/:collection_id`
- - Request: { query: {token}, params: {collection_id} }
- - Response: { message }
+ - Request: 
+```json
+{ "query": { "token": "example_user_token_xxx" }, "params": {"collection_id": "123456789"} }
+```
+ - Response: 
+```json
+{ "kratoos":{"kratoo_title": "kratoo title", "kratoo_id": "1234567"}[] }
+```
 8. Get collection by kratoo id: `/collection/kratoo/:kratooId`
- - Request: { query: {token}, params: {kratooId} }
- - Response: { message }
+ - Request: 
+```json
+{ "query": {"token": "example_user_token_xxx"}, "params": {"kratooId" : "123456"} }
+```
+ - Response: 
+```json
+{ "collections": "collection[]", "checkFavorite": "True"}
+```
 9. Add favorite item to collection: `/add_to_collection`
- - Request: { body: {kratoo_id, collection_id} }
- - Response: { message }
+ - Request: 
+```json
+{ "body": {"kratoo_id": "123456", "collection_id": "123456789"} }
+```
+ - Response: 
+```json
+{ "message": "Added" }
 10. Update favorite item: `/update_to_collection`
- - Request: { body: {kratoo_ids, collection_ids} }
- - Response: { message }
+ - Request: 
+```json
+{ "body": {"kratoo_ids": "kradtoo_id[]", "collection_ids": "collection_id[]"} }
+```
+ - Response: 
+```json
+{ "message": "Updated" }
+```
