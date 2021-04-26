@@ -1,25 +1,25 @@
 ### Authorization
 
-1. `/signIn`
-2. `/signUp`
-3. `/user/:userToken`
-4. `/user/:userToken/password`
+1. Sign in: `/signIn`
+2. Sign up: `/signUp`
+3. Log in: `/user/:userToken`
+4. Change password: `/user/:userToken/password`
 
 ### Map
 
-1. `/pin`
-2. `/kratoo/:kratooId`
-3. `/load_data`
+1. Pin: `/pin`
+2. Review content: `/kratoo/:kratooId`
+3. Match content with pin: `/load_data`
 
 ### Collection
 
-1. `/create_new_collection`
-2. `/copy_collection`
-3. `/edit_collection`
-4. `/delete_collection`
-5. `/collection_detail/:collection_id`
-6. `/collections`
-7. `/collection/:collection_id`
-8. `/collection/kratoo/:kratooId`
-9. `/add_to_collection`
-10. `/update_to_collection`
+1. Create new collection: `/create_new_collection`
+2. Copy collection: `/copy_collection`
+3. Edit collection: `/edit_collection`
+4. Delete collection: `/delete_collection`
+5. Get collection by id: `/collection_detail/:collection_id`
+6. List of collection: `/collections`
+7. Get collection: `/collection/:collection_id`
+8. Get collection by kratoo id: `/collection/kratoo/:kratooId`
+9. Add favorite item to collection: `/add_to_collection`
+10. Update favorite item: `/update_to_collection`
