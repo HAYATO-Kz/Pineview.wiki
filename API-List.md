@@ -121,7 +121,7 @@
 ```
  - Response: 
 ```json
-{ "collection_icon": "king", "collection_color": "#ffffff", "collection_title": "collection title", "collection_id": "123456789","kratoo_ids":string[]}[]
+{ "collection_icon": "king", "collection_color": "#ffffff", "collection_title": "collection title", "collection_id": "123456789","kratoo_ids":"kratoo_id[]"}[]
 ```
 7. Get collection: `/collection/:collection_id`
  - Request: 
