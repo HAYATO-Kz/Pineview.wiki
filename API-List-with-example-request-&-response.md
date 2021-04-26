@@ -51,7 +51,7 @@
 1. Pin: `/pin`
  - Request: 
 ```json
-{ "params": {"kratooID": "0123456789"} }
+{ "query": {"type": "all", "maxLat": "123.12", "minLat": "123.00", "maxLng": "20.21", "minLng": "20.00"} }
 ```
  - Response: 
 ```json
@@ -70,16 +70,37 @@
 ### Collection
 
 1. Create new collection: `/create_new_collection`
- - Request: { body: {collection_title, userToken, collection_icon, collectio_color} }
- - Response: { message }
+ - Request: 
+```json
+{ "body": {"collection_title": "collection title", "userToken": "example_jwt_token_xxx", "collection_icon": "king", "collectio_color": "#ffffff"} }
+```
+ - Response: 
+```json
+{ "message" :"Created" }
+```
 2. Copy collection: `/copy_collection`
- - Request: { body: {userToken, collection_id} }
- - Response: { message }
+ - Request: 
+```json
+{ "body": {"userToken": "example_jwt_token_xxx", "collection_id", : "123456789"} }
+```
+ - Response:
+```json
+{ "message": "collection created" }
+```
 3. Edit collection: `/edit_collection`
- - Request: { body: {collection_title, userToken, collection_icon, collectio_color, collection_id} }
- - Response: { message }
+ - Request: 
+```json
+{ "body": {"collection_title": "collection title", "userToken": "example_jwt_token_xxx", "collection_icon": "king", "collectio_color": "#ffffff", "collection_id": "123456789"} }
+```
+ - Response:
+```json
+{ "message": "edited" }
+```
 4. Delete collection: `/delete_collection`
- - Request: { body: {collection_id} }
+ - Request: 
+```json
+{ "body": {"collection_id" :"123456789"} }
+```
  - Response: { message }
 5. Get collection by id: `/collection_detail/:collection_id`
  - Request: { params: {collection_id} }
