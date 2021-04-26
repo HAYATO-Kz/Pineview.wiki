@@ -1,20 +1,50 @@
 ### User & Authorization
 
 1. Sign in: `/signIn`
- - Request: { body: {email, password} }
- - Response: { authToken }
+ - Request: 
+```json
+{ "body": {"email":"email@email.com", "password":"password"} }
+```
+ - Response: 
+```json
+{ "authToken": "example_jwt_token_xxx" }
+```
 2. Sign up: `/signUp`
- - Request: { body: {email, password, username} }
- - Response: kratoo: { authToken }
+ - Request: 
+```json
+{ "body": { "email": "email@email.com", "password": "password", "username": "username" } }
+```
+ - Response: 
+```json
+{ "kratoo": { "authToken": "example_jwt_token_xxx" } }
+```
 3. Get user: `/user/:userToken`
- - Request: { params: {userToken} }
- - Response: { user }
+ - Request: 
+```json
+{ "params": {"userToken": "example_jwt_token_xxx"} }
+```
+ - Response: 
+```json
+{ "user": {"username": "username", "email": "email@email.com", "user_color": "#ffffff" } }
+```
 4. Edit Profile: `/user/:userToken`
- - Request: { params: {userToken}, body: {username, user_color} }
- - Response: { message }
+ - Request: 
+```json
+{ "params": {"userToken": "example_jwt_token_xxx"}, "body": {"username": "username", "user_color": "#ffffff"} }
+```
+ - Response: 
+```json
+{ "message": "Updated" }
+```
 5. Change password: `/user/:userToken/password`
- - Request: { params: {userToken}, body: {oldPassword, newPassword} }
- - Response: { message: "Update success" }
+ - Request: 
+```json
+{ "params": { "userToken": "example_jwt_token_xxx" }, "body": {"oldPassword": "oldPassowrd", "newPassword": "newPassword"} }
+```
+ - Response: 
+```json
+{ "message": "Update success" }
+```
 
 ### Map
 
