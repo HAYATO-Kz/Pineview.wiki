@@ -149,6 +149,7 @@
  - Response: 
 ```json
 { "message": "Added" }
+```
 10. Update favorite item: `/update_to_collection`
  - Request: 
 ```json
