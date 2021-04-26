@@ -1,7 +1,7 @@
 # Welcome to the Pineview wiki!
 
 ## Table of Contents
-- [Project Repositories]()
+- [Project Repositories](https://github.com/HAYATO-Kz/Pineview/wiki#project-repositories)
 - [Installation & Setup]()
 - [API request/response]()
 
