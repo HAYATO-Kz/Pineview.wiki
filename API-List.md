@@ -49,11 +49,23 @@
 ### Map
 
 1. Pin: `/pin`
- - Request: { params: {kratooID} }
- - Response: ({kratooTitle, kratooID, postions:{lat,lng}, type}[])[]
+ - Request: 
+```json
+{ "params": {"kratooID": "0123456789"} }
+```
+ - Response: 
+```json
+({"kratooTitle": "kratoo title", "kratooID": "0123456789", "postions": {"lat": "-123.212", "lng": "12.21"}, "type": "all"}[])[]
+```
 2. Review content: `/kratoo/:kratooId`
- - Request: { query: {type, maxLat, minLat, MaxLng, MinLng} }
- - Response: kratoo: { kratooTitle, kratooID, postions:{lat,lng}, type }
+ - Request:
+```json
+{ "query": { "kratooId": "0123456789"} }
+```
+ - Response: 
+```json
+{ "kratoo": { "kratooTitle": "kratoo title", "kratooID": "0123456789", "postions":  {"lat": "-123.212", "lng": "12.21"}, "type": "all"}}
+```
 
 ### Collection
 
