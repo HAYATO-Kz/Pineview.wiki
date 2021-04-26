@@ -1,25 +1,59 @@
-### Authorization
+### User & Authorization
 
 1. Sign in: `/signIn`
+ - Request: { body: {email, password} }
+ - Response: { authToken }
 2. Sign up: `/signUp`
-3. Log in: `/user/:userToken`
-4. Change password: `/user/:userToken/password`
+ - Request: { body: {email, password, username} }
+ - Response: kratoo: { authToken }
+3. Get user: `/user/:userToken`
+ - Request: { params: {userToken} }
+ - Response: { user }
+4. Edit Profile: `/user/:userToken`
+ - Request: { params: {userToken}, body: {username, user_color} }
+ - Response: { message }
+5. Change password: `/user/:userToken/password`
+ - Request: { params: {userToken}, body: {oldPassword, newPassword} }
+ - Response: { message: "Update success" }
 
 ### Map
 
 1. Pin: `/pin`
+ - Request: { params: {kratooID} }
+ - Response: ({kratooTitle, kratooID, postions:{lat,lng}, type}[])[]
 2. Review content: `/kratoo/:kratooId`
-3. Match content with pin: `/load_data`
+ - Request: { query: {type, maxLat, minLat, MaxLng, MinLng} }
+ - Response: kratoo: { kratooTitle, kratooID, postions:{lat,lng}, type }
 
 ### Collection
 
 1. Create new collection: `/create_new_collection`
+ - Request: { body: {collection_title, userToken, collection_icon, collectio_color} }
+ - Response: { message }
 2. Copy collection: `/copy_collection`
+ - Request: { body: {userToken, collection_id} }
+ - Response: { message }
 3. Edit collection: `/edit_collection`
+ - Request: { body: {collection_title, userToken, collection_icon, collectio_color, collection_id} }
+ - Response: { message }
 4. Delete collection: `/delete_collection`
+ - Request: { body: {collection_id} }
+ - Response: { message }
 5. Get collection by id: `/collection_detail/:collection_id`
+ - Request: { params: {collection_id} }
+ - Response: { message }
 6. List of collection: `/collections`
+ - Request: { query: {token} }
+ - Response: { message }
 7. Get collection: `/collection/:collection_id`
+ - Request: { query: {token}, params: {collection_id} }
+ - Response: { message }
 8. Get collection by kratoo id: `/collection/kratoo/:kratooId`
+ - Request: { query: {token}, params: {kratooId} }
+ - Response: { message }
 9. Add favorite item to collection: `/add_to_collection`
+ - Request: { body: {kratoo_id, collection_id} }
+ - Response: { message }
 10. Update favorite item: `/update_to_collection`
+ - Request: { body: {kratoo_ids, collection_ids} }
+ - Response: { message }
