@@ -1,9 +1,11 @@
-Welcome to the Pineview wiki!
+# Welcome to the Pineview wiki!
 
-Table of Contents
-- Installation & Setup
-   - [Front-end]()
-   - [Back-end]()
-- API request/response
-   - [Front-end](https://github.com/HAYATO-Kz/Pineview/wiki/API-request-response#front-end)
-   - [Back-end](https://github.com/HAYATO-Kz/Pineview/wiki/API-request-response#back-end)
+## Table of Contents
+- [Project Repositories]()
+- [Installation & Setup]()
+- [API request/response]()
+
+### Project Repositories
+- Front-end: https://github.com/HAYATO-Kz/Pineview
+- Back-end: https://github.com/poom201211/BackendFinalProject
+
